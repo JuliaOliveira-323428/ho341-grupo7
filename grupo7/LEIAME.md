@@ -46,8 +46,9 @@ Não inclua `.RData` nem `.Rhistory`.
 | `02_limpeza.R` | verificações de leitura, sinais, duplicatas, unidades, identificador e ausentes; construção das proporções | `data/microrregioes_af_2017.*`, `output/tabelas/limpeza_*.csv` |
 | `03_descritiva_bivariada.R` | contexto, descritivas e análise bivariada | `output/tabelas/A_*, B_*, C_*`, `figs/*.png`, `output/sessao_R.txt` |
 | `04_metadados.R` | confere, na API de agregados do IBGE, o nome de cada tabela, variável, unidade e categoria pedida | `output/tabelas/metadados_tabelas.csv` |
-| `rodar_tudo.R` | roda os scripts 00 a 04 em sequência | — |
-| `Cod_inteiro_G7_versaoparcial.R` | os scripts 00 a 04 num único arquivo (mesmo código) | os mesmos arquivos |
+| `05_multivariada.R` | **trabalho final:** decomposição da variância por região, Pearson × Spearman, corte das microrregiões pequenas, ACP (Pearson e Spearman), Ward, perfis, robustez (k-médias e corte) e validação externa | `output/tabelas/E*`, `figs/E*` |
+| `rodar_tudo.R` | roda os scripts 00 a 05 em sequência | — |
+| `Cod_inteiro_G7_versaoparcial.R` | registro da **entrega parcial**: os scripts 00 a 04 num único arquivo, como estavam em 22/10 (ainda com os valores críticos, retirados no trabalho final) | os mesmos arquivos da parcial |
 
 ## Resultados gravados
 
@@ -60,12 +61,39 @@ Não inclua `.RData` nem `.Rhistory`.
 | `B_extremos_valor_producao.csv` | 10 maiores e 10 menores valores da produção | Seção 4 |
 | `C1_correlacao_spearman.csv`, `C1_correlacao_pearson.csv` | matrizes de correlação (Pearson com o valor da produção em log) | Figura 1, Seção 5 |
 | `C3_spearman_por_regiao.csv` | Spearman de cada fator com o valor da produção, por região | Tabela 3 |
-| `C3_valores_criticos.csv` | valor crítico do Spearman a 5%, por região | nota da Tabela 3 |
-| `C4_contingencia_regiao_quartil_vp.csv` | quartis do valor da produção × região (qui-quadrado e V de Cramér no console) | — |
+| `C4_contingencia_regiao_quartil_vp.csv` | quartis do valor da produção × região (V de Cramér no console) | — |
 | `figs/B3_caixas_por_regiao.png` | diagramas de caixa por região | Apêndice B |
 | `figs/C1_mapa_correlacao.png` | mapa de calor do Spearman | Figura 1 |
 | `figs/B1_histogramas.png`, `B2_valor_producao_log.png`, `C2_dispersao_fatores_valor.png` | histogramas e dispersões | reservados para o trabalho final |
 | `output/sessao_R.txt` | versões do R e dos pacotes usados | referências (R e sidrar) |
+
+### Trabalho final (`05_multivariada.R`)
+
+As decisões do grupo estão no topo do script: `CORTE_N_AF <- 300` (D4) e
+`K_GRUPOS <- 4` (D6). A ACP principal usa a matriz de Pearson (D3), o
+agrupamento usa as seis proporções padronizadas (D6), e o valor da produção só
+entra na validação externa (D1). Não há testes de significância (D2): o Censo
+é a população.
+
+| Arquivo | Conteúdo | Onde entra |
+|---|---|---|
+| `E1_decomposicao_variancia_regiao.csv` | % da variância de cada variável entre e dentro das Grandes Regiões | Seção 4 |
+| `E2_pearson_x_spearman.csv` | os 21 pares, Pearson e Spearman lado a lado | Seção 5 |
+| `E2_financiamento_por_regiao.csv` | correlação do financiamento com cooperativismo e orientação, por região e sem o Sul | Seções 5 e 7 |
+| `E3_microrregioes_excluidas.csv`, `E3_resumo_corte.csv`, `figs/E3_histograma_n_af.png` | as 7 microrregiões com menos de 300 estabelecimentos | Seção 6 |
+| `E4_kmo.csv` | KMO geral e por variável | Seção 7 |
+| `E4_acp_autovalores.csv`, `figs/E4_scree.png` | autovalores e variância explicada | Seção 7 |
+| `E4_acp_cargas.csv`, `figs/E4_circulo_correlacoes.png` | cargas (correlação variável × componente) e comunalidades | Seção 7 |
+| `E4_acp_escores.csv` | escores de cada microrregião em CP1 a CP3 | Apêndice |
+| `E5_*` | ACP pela matriz de Spearman e comparação das cargas | Apêndice + Seção 7 |
+| `E6_alturas_fusao.csv`, `E6_silhueta.csv`, `figs/E6_dendrograma.png` | escolha do número de grupos | Seção 8 |
+| `E6_grupo_de_cada_microrregiao.csv` | grupo de cada microrregião (1 = menor média em CP1) | Apêndice |
+| `E7_perfil_dos_grupos.csv` | média de cada grupo nas seis proporções (pontos percentuais) | Seção 8 |
+| `E8_*` | concordância Ward × k-médias e com × sem o corte | Seção 8 |
+| `E9_validacao_valor_producao.csv`, `figs/E9_valor_producao_por_grupo.png` | valor da produção por estabelecimento em cada grupo | Seção 9 |
+| `E9_variancia_vp_grupos_x_regioes.csv` | quanto da variância do valor da produção os grupos e as regiões explicam | Seção 9 |
+| `E9_composicao_regional.csv`, `E9_grupos_por_uf.csv` | grupos × região e grupos × UF | Seção 9 |
+| `figs/E10_grupos_plano_acp.png` | microrregiões no plano CP1 × CP2, coloridas por grupo | Seção 8 |
 
 ## Variáveis (Tabela 9 do roteiro)
 

@@ -1,0 +1,552 @@
+cod_micro,nome_micro,uf,regiao,PC1,PC2,PC3
+11001,Porto Velho,RO,Norte,0.513,-1.128,1.203
+11002,Guajará-Mirim,RO,Norte,0.585,-0.888,0.538
+11003,Ariquemes,RO,Norte,-0.031,-0.835,1.083
+11004,Ji-Paraná,RO,Norte,0.615,-0.818,1.174
+11005,Alvorada D'Oeste,RO,Norte,0.714,0.529,1.443
+11006,Cacoal,RO,Norte,0.491,0.357,1.062
+11007,Vilhena,RO,Norte,0.521,-0.207,0.765
+11008,Colorado do Oeste,RO,Norte,0.731,-1.009,0.773
+12001,Cruzeiro do Sul,AC,Norte,-2.268,-0.015,-2.158
+12002,Tarauacá,AC,Norte,-1.99,-1.487,-1.672
+12003,Sena Madureira,AC,Norte,-2.07,-1.401,-1.49
+12004,Rio Branco,AC,Norte,-0.269,-0.645,1.26
+12005,Brasiléia,AC,Norte,-0.653,-1.382,0.466
+13001,Rio Negro,AM,Norte,-3.392,-1.601,-3.094
+13002,Japurá,AM,Norte,-2.569,-2.038,-0.874
+13003,Alto Solimões,AM,Norte,-2.658,-1.314,-1.968
+13004,Juruá,AM,Norte,-2.734,-1.113,-2.923
+13005,Tefé,AM,Norte,-1.929,-0.504,-0.881
+13006,Coari,AM,Norte,-2.115,-1.256,-1.68
+13007,Manaus,AM,Norte,-0.925,0.265,0.669
+13008,Rio Preto da Eva,AM,Norte,-0.305,1.919,-0
+13009,Itacoatiara,AM,Norte,-0.855,-0.882,0.708
+13010,Parintins,AM,Norte,-1.831,-1.067,-0.74
+13011,Boca do Acre,AM,Norte,-2.539,-1.685,-1.903
+13012,Purus,AM,Norte,-2.859,-1.491,-2.375
+13013,Madeira,AM,Norte,-1.496,-0.756,-1.005
+14001,Boa Vista,RR,Norte,-1.846,0.115,-1.58
+14002,Nordeste de Roraima,RR,Norte,-2.519,-0.04,-1.771
+14003,Caracaraí,RR,Norte,-0.865,-0.61,0.617
+14004,Sudeste de Roraima,RR,Norte,-1.208,0.15,-0.592
+15001,Óbidos,PA,Norte,-2.082,-1.627,-0.529
+15002,Santarém,PA,Norte,-1.55,-1.411,0.03
+15003,Almeirim,PA,Norte,-1.957,-1.428,-0.502
+15004,Portel,PA,Norte,-2.644,-2.148,-0.876
+15005,Furos de Breves,PA,Norte,-2.222,-1.723,-0.422
+15006,Arari,PA,Norte,-2.123,-1.76,-0.372
+15007,Belém,PA,Norte,-1.728,-0.917,0.184
+15008,Castanhal,PA,Norte,-1.257,0.635,0.533
+15009,Salgado,PA,Norte,-1.989,0.351,-0.442
+15010,Bragantina,PA,Norte,-1.695,-0.178,0.194
+15011,Cametá,PA,Norte,-1.549,-1.336,0.694
+15012,Tomé-Açu,PA,Norte,-1.626,-1.033,0.036
+15013,Guamá,PA,Norte,-2.021,-0.771,-0.431
+15014,Itaituba,PA,Norte,-1.66,-1.511,0.482
+15015,Altamira,PA,Norte,-1.364,-0.928,0.729
+15016,Tucuruí,PA,Norte,-1.019,-0.955,0.528
+15017,Paragominas,PA,Norte,-1.43,-0.485,-0.635
+15018,São Félix do Xingu,PA,Norte,-1.225,-1.68,0.529
+15019,Parauapebas,PA,Norte,-1.151,-0.148,0.139
+15020,Marabá,PA,Norte,-1.172,-0.394,0.333
+15021,Redenção,PA,Norte,-0.704,-1.245,1.433
+15022,Conceição do Araguaia,PA,Norte,-1.172,-1.408,0.608
+16001,Oiapoque,AP,Norte,-3.649,1.006,-4.535
+16002,Amapá,AP,Norte,-1.855,-1.271,-0.199
+16003,Macapá,AP,Norte,-1.22,0.942,-0.203
+16004,Mazagão,AP,Norte,-2.137,0.496,-3.733
+17001,Bico do Papagaio,TO,Norte,-1,-0.242,-0.147
+17002,Araguaína,TO,Norte,-0.761,-0.173,0.242
+17003,Miracema do Tocantins,TO,Norte,-0.403,-0.705,0.926
+17004,Rio Formoso,TO,Norte,-0.193,-0.392,0.257
+17005,Gurupi,TO,Norte,-0.061,-0.311,0.475
+17006,Porto Nacional,TO,Norte,-0.807,0.245,0.344
+17007,Jalapão,TO,Norte,-1.332,-1.498,0.834
+17008,Dianópolis,TO,Norte,-0.664,-1.335,0.825
+21001,Litoral Ocidental Maranhense,MA,Nordeste,-2.21,-0.684,-1.133
+21002,Aglomeração Urbana de São Luís,MA,Nordeste,-1.001,2.227,1.524
+21003,Rosário,MA,Nordeste,-3.423,-0.581,-3.67
+21004,Lençóis Maranhenses,MA,Nordeste,-2.551,-0.657,-1.675
+21005,Baixada Maranhense,MA,Nordeste,-2.322,-0.44,-1.655
+21006,Itapecuru Mirim,MA,Nordeste,-3.229,-0.113,-3.34
+21007,Gurupi,MA,Nordeste,-1.752,-0.98,-0.15
+21008,Pindaré,MA,Nordeste,-1.547,-1.13,-0.401
+21009,Imperatriz,MA,Nordeste,-1.036,-0.476,-0.278
+21010,Médio Mearim,MA,Nordeste,-2.177,-0.461,-2.195
+21011,Alto Mearim e Grajaú,MA,Nordeste,-1.69,-1.057,-0.208
+21012,Presidente Dutra,MA,Nordeste,-2.482,-0.648,-2.366
+21013,Baixo Parnaíba Maranhense,MA,Nordeste,-3.103,-1.287,-2.634
+21014,Chapadinha,MA,Nordeste,-2.821,-1.041,-1.977
+21015,Codó,MA,Nordeste,-2.286,0.717,-2.463
+21016,Coelho Neto,MA,Nordeste,-2.862,1.165,-3.171
+21017,Caxias,MA,Nordeste,-2.642,0.061,-3.265
+21018,Chapadas do Alto Itapecuru,MA,Nordeste,-1.638,-0.336,-0.803
+21019,Porto Franco,MA,Nordeste,-0.507,-0.952,1.066
+21020,Gerais de Balsas,MA,Nordeste,-0.727,-0.561,0.132
+21021,Chapadas das Mangabeiras,MA,Nordeste,-1.199,-1.015,0.111
+22001,Baixo Parnaíba Piauiense,PI,Nordeste,-1.533,0.002,-0.904
+22002,Litoral Piauiense,PI,Nordeste,-1,-0.207,0.692
+22003,Teresina,PI,Nordeste,-1.215,0.741,-0.409
+22004,Campo Maior,PI,Nordeste,-1.06,0.121,-0.669
+22005,Médio Parnaíba Piauiense,PI,Nordeste,-2.009,-0.492,-1.845
+22006,Valença do Piauí,PI,Nordeste,-1.304,-0.215,-0.554
+22007,Alto Parnaíba Piauiense,PI,Nordeste,-1.636,-1.075,-0.593
+22008,Bertolínia,PI,Nordeste,-1.209,-0.782,-0.11
+22009,Floriano,PI,Nordeste,-1.26,-0.343,-0.031
+22010,Alto Médio Gurguéia,PI,Nordeste,-1.017,-0.645,-0.058
+22011,São Raimundo Nonato,PI,Nordeste,-1.137,-0.554,0.472
+22012,Chapadas do Extremo Sul Piauiense,PI,Nordeste,-1.081,-1.627,-0.071
+22013,Picos,PI,Nordeste,-0.898,-0.314,0.471
+22014,Pio IX,PI,Nordeste,-1.449,-0.455,-0.014
+22015,Alto Médio Canindé,PI,Nordeste,-1.031,-0.624,0.185
+23001,Litoral de Camocim e Acaraú,CE,Nordeste,-1.045,-0.209,0.241
+23002,Ibiapaba,CE,Nordeste,-0.988,0.978,-0.268
+23003,Coreaú,CE,Nordeste,-1.017,-0.17,-0.405
+23004,Meruoca,CE,Nordeste,-0.602,-0.36,0.365
+23005,Sobral,CE,Nordeste,-1.208,0.099,-0.758
+23006,Ipu,CE,Nordeste,-1.659,0.106,-0.787
+23007,Santa Quitéria,CE,Nordeste,-1.679,0.831,-1.459
+23008,Itapipoca,CE,Nordeste,-0.744,-0.067,0.608
+23009,Baixo Curu,CE,Nordeste,-0.824,0.272,1.192
+23010,Uruburetama,CE,Nordeste,-1.115,0.376,-1.609
+23011,Médio Curu,CE,Nordeste,-0.916,0.782,-0.469
+23012,Canindé,CE,Nordeste,-1.478,0.592,-0.801
+23013,Baturité,CE,Nordeste,-1.074,-0.305,-0.186
+23014,Chorozinho,CE,Nordeste,-1.077,-0.582,0.214
+23015,Cascavel,CE,Nordeste,-0.742,-0.173,0.517
+23016,Fortaleza,CE,Nordeste,-1.282,0.15,-0.144
+23017,Pacajus,CE,Nordeste,-0.845,-0.175,1.05
+23018,Sertão de Cratéus,CE,Nordeste,-0.828,0.195,-0.2
+23019,Sertão de Quixeramobim,CE,Nordeste,-1.074,0.343,-0.485
+23020,Sertão de Inhamuns,CE,Nordeste,-1.336,0.18,-0.867
+23021,Sertão de Senador Pompeu,CE,Nordeste,-0.416,-0.133,-0.04
+23022,Litoral de Aracati,CE,Nordeste,-1.502,-0.328,0.632
+23023,Baixo Jaguaribe,CE,Nordeste,-0.595,0.814,0.494
+23024,Médio Jaguaribe,CE,Nordeste,-0.411,0.127,-0.277
+23025,Serra do Pereiro,CE,Nordeste,-1.195,-0.253,-1.458
+23026,Iguatu,CE,Nordeste,-1.191,0.034,-0.491
+23027,Várzea Alegre,CE,Nordeste,-1.395,0.23,-0.749
+23028,Lavras da Mangabeira,CE,Nordeste,-1.118,1.127,-0.666
+23029,Chapada do Araripe,CE,Nordeste,-1.578,0.082,-1.041
+23030,Caririaçu,CE,Nordeste,-0.389,0.22,-0.078
+23031,Barro,CE,Nordeste,-0.4,0.52,-0.093
+23032,Cariri,CE,Nordeste,-0.387,0.122,0.289
+23033,Brejo Santo,CE,Nordeste,-0.409,0.026,0.771
+24001,Mossoró,RN,Nordeste,-0.991,0.393,-0.649
+24002,Chapada do Apodi,RN,Nordeste,-0.098,1.174,0.491
+24003,Médio Oeste,RN,Nordeste,-0.595,0.644,-0.075
+24004,Vale do Açu,RN,Nordeste,-0.821,1.995,-0.442
+24005,Serra de São Miguel,RN,Nordeste,-0.197,-0.559,0.989
+24006,Pau dos Ferros,RN,Nordeste,-0.105,-0.833,0.654
+24007,Umarizal,RN,Nordeste,0.255,-0.142,0.472
+24008,Macau,RN,Nordeste,-1.218,2.704,-0.852
+24009,Angicos,RN,Nordeste,0.094,1.126,-0.765
+24010,Serra de Santana,RN,Nordeste,-0.156,-0.005,0.565
+24011,Seridó Ocidental,RN,Nordeste,0.256,0.817,0.655
+24012,Seridó Oriental,RN,Nordeste,0.819,1.015,0.486
+24013,Baixa Verde,RN,Nordeste,-0.841,1.18,-1.181
+24014,Borborema Potiguar,RN,Nordeste,0.505,-0.273,0.287
+24015,Agreste Potiguar,RN,Nordeste,-0.524,-0.246,0.32
+24016,Litoral Nordeste,RN,Nordeste,-1.234,1.358,-0.308
+24017,Macaíba,RN,Nordeste,-1.556,1.735,-0.43
+24019,Litoral Sul,RN,Nordeste,-1.248,0.08,-0.223
+25001,Catolé do Rocha,PB,Nordeste,1.032,0.584,-0.153
+25002,Cajazeiras,PB,Nordeste,-0.027,0.21,0.233
+25003,Sousa,PB,Nordeste,0.268,1.045,-0.432
+25004,Patos,PB,Nordeste,0.701,1.47,0.107
+25005,Piancó,PB,Nordeste,-0.361,0.248,0.959
+25006,Itaporanga,PB,Nordeste,-0.542,1.081,-0.06
+25007,Serra do Teixeira,PB,Nordeste,-0.233,-0.298,0.571
+25008,Seridó Ocidental Paraibano,PB,Nordeste,0.628,0.666,-0.03
+25009,Seridó Oriental Paraibano,PB,Nordeste,-0.175,-0.218,0.546
+25010,Cariri Ocidental,PB,Nordeste,0.646,0.269,0.796
+25011,Cariri Oriental,PB,Nordeste,0.174,0.176,1.038
+25012,Curimataú Ocidental,PB,Nordeste,-0.124,0.039,-0.321
+25013,Curimataú Oriental,PB,Nordeste,-0.498,-0.372,-0.293
+25014,Esperança,PB,Nordeste,-0.489,0.16,-0.036
+25015,Brejo Paraibano,PB,Nordeste,-0.519,0.053,0.114
+25016,Guarabira,PB,Nordeste,-0.632,-0.254,0.237
+25017,Campina Grande,PB,Nordeste,-0.631,-0.245,0.92
+25018,Itabaiana,PB,Nordeste,-1.576,0.036,-2.021
+25019,Umbuzeiro,PB,Nordeste,-0.422,0.108,0.223
+25020,Litoral Norte,PB,Nordeste,-1.222,0.656,0.352
+25021,Sapé,PB,Nordeste,-1.25,1.325,-0.674
+25022,João Pessoa,PB,Nordeste,-1.018,1.981,-0.658
+25023,Litoral Sul,PB,Nordeste,-1.563,1.892,-0.316
+26001,Araripina,PE,Nordeste,-0.501,-0.332,0.901
+26002,Salgueiro,PE,Nordeste,-0.747,0.279,0.511
+26003,Pajeú,PE,Nordeste,-0.688,-0.108,0.978
+26004,Sertão do Moxotó,PE,Nordeste,-0.989,-0.148,1.458
+26005,Petrolina,PE,Nordeste,-1.061,2.189,0.139
+26006,Itaparica,PE,Nordeste,-0.885,0.767,0.792
+26007,Vale do Ipanema,PE,Nordeste,-0.813,-0.712,1.008
+26008,Vale do Ipojuca,PE,Nordeste,-0.733,-0.314,1.183
+26009,Alto Capibaribe,PE,Nordeste,-0.739,-0.966,1.229
+26010,Médio Capibaribe,PE,Nordeste,-0.961,-0.587,1.319
+26011,Garanhuns,PE,Nordeste,-0.548,-0.414,1.078
+26012,Brejo Pernambucano,PE,Nordeste,-1.235,0.411,0.969
+26013,Mata Setentrional Pernambucana,PE,Nordeste,-1.93,0.13,-1.137
+26014,Vitória de Santo Antão,PE,Nordeste,-1.315,0.928,0.772
+26015,Mata Meridional Pernambucana,PE,Nordeste,-1.588,0.073,-0.218
+26016,Itamaracá,PE,Nordeste,-1.583,-0.368,-0.063
+26017,Recife,PE,Nordeste,-2.035,2.073,-0.649
+26018,Suape,PE,Nordeste,-1.654,0.22,0.128
+27001,Serrana do Sertão Alagoano,AL,Nordeste,-0.772,-0.81,1.089
+27002,Alagoana do Sertão do São Francisco,AL,Nordeste,-0.928,-0.156,0.94
+27003,Santana do Ipanema,AL,Nordeste,-0.519,-0.955,1.029
+27004,Batalha,AL,Nordeste,-0.784,-1.181,0.893
+27005,Palmeira dos Índios,AL,Nordeste,-0.639,-0.58,0.682
+27006,Arapiraca,AL,Nordeste,-1.3,-0.453,-0.187
+27007,Traipu,AL,Nordeste,-1.654,-0.905,-0.171
+27008,Serrana dos Quilombos,AL,Nordeste,-1.536,0.249,0.104
+27009,Mata Alagoana,AL,Nordeste,-2.482,0.598,-2.225
+27010,Litoral Norte Alagoano,AL,Nordeste,-1.092,-0.396,0.253
+27012,São Miguel dos Campos,AL,Nordeste,-0.904,-0.277,-1.46
+27013,Penedo,AL,Nordeste,-0.594,-0.417,-0.453
+28001,Sergipana do Sertão do São Francisco,SE,Nordeste,-0.606,-0.419,0.794
+28002,Carira,SE,Nordeste,-0.614,-1.011,0.247
+28003,Nossa Senhora das Dores,SE,Nordeste,-1.428,-1.345,0.724
+28004,Agreste de Itabaiana,SE,Nordeste,-1.603,0.426,0.197
+28005,Tobias Barreto,SE,Nordeste,-0.9,-1.184,0.559
+28006,Agreste de Lagarto,SE,Nordeste,-1.258,-0.65,0.24
+28007,Propriá,SE,Nordeste,-1.542,-0.354,-0.858
+28008,Cotinguiba,SE,Nordeste,-1.394,-0.922,-0.416
+28009,Japaratuba,SE,Nordeste,-1.793,-1.23,0.023
+28010,Baixo Cotinguiba,SE,Nordeste,-1.13,-0.102,0.053
+28011,Aracaju,SE,Nordeste,-1.443,-0.412,0.464
+28012,Boquim,SE,Nordeste,-0.722,-1.059,0.746
+28013,Estância,SE,Nordeste,-1.313,-0.446,0.336
+29001,Barreiras,BA,Nordeste,-0.966,-0.359,1.138
+29002,Cotegipe,BA,Nordeste,-0.807,-1.192,0.824
+29003,Santa Maria da Vitória,BA,Nordeste,-0.57,-0.197,1.166
+29004,Juazeiro,BA,Nordeste,-0.987,-0.122,0.218
+29005,Paulo Afonso,BA,Nordeste,-1.931,-0.129,-0.532
+29006,Barra,BA,Nordeste,-1.693,-0.895,0.089
+29007,Bom Jesus da Lapa,BA,Nordeste,-1.433,-0.575,-0.032
+29008,Senhor do Bonfim,BA,Nordeste,-0.839,-1.033,0.557
+29009,Irecê,BA,Nordeste,-1.705,-0.797,-0.241
+29010,Jacobina,BA,Nordeste,-1.272,-0.915,0.246
+29011,Itaberaba,BA,Nordeste,-1.313,-0.837,-0.152
+29012,Feira de Santana,BA,Nordeste,-0.742,-0.797,1.16
+29013,Jeremoabo,BA,Nordeste,-0.759,-1.2,-0.043
+29014,Euclides da Cunha,BA,Nordeste,-0.927,-1.388,0.316
+29015,Ribeira do Pombal,BA,Nordeste,-0.994,-1.36,0.33
+29016,Serrinha,BA,Nordeste,-0.665,-1.13,0.774
+29017,Alagoinhas,BA,Nordeste,-0.901,-1.17,0.846
+29018,Entre Rios,BA,Nordeste,-1.131,-0.62,0.318
+29019,Catu,BA,Nordeste,-1.639,0.389,0.496
+29020,Santo Antônio de Jesus,BA,Nordeste,-0.73,-0.389,1.056
+29021,Salvador,BA,Nordeste,-1.465,1.309,0.85
+29022,Boquira,BA,Nordeste,-0.835,-1.094,1.052
+29023,Seabra,BA,Nordeste,-1.043,0.112,0.484
+29024,Jequié,BA,Nordeste,-1.136,-0.343,0.774
+29025,Livramento do Brumado,BA,Nordeste,-1.005,2.042,1.668
+29026,Guanambi,BA,Nordeste,-0.668,0.359,1.243
+29027,Brumado,BA,Nordeste,-0.468,0.176,1.502
+29028,Vitória da Conquista,BA,Nordeste,-0.797,-0.591,0.855
+29029,Itapetinga,BA,Nordeste,-0.949,-1.124,0.16
+29030,Valença,BA,Nordeste,-0.994,-1.47,0.371
+29031,Ilhéus-Itabuna,BA,Nordeste,-1.741,-0.94,-0.429
+29032,Porto Seguro,BA,Nordeste,-1.068,-0.363,-0.322
+31001,Unaí,MG,Sudeste,-0.017,-0.075,-0.107
+31002,Paracatu,MG,Sudeste,0.318,-0.664,0.812
+31003,Januária,MG,Sudeste,0.228,-0.716,1.104
+31004,Janaúba,MG,Sudeste,0.589,0.394,1.345
+31005,Salinas,MG,Sudeste,0.3,-0.262,1.42
+31006,Pirapora,MG,Sudeste,0.647,-0.103,0.316
+31007,Montes Claros,MG,Sudeste,0.437,0.103,1.074
+31008,Grão Mogol,MG,Sudeste,0.218,-0.36,1.538
+31009,Bocaiúva,MG,Sudeste,0.802,0.721,0.861
+31010,Diamantina,MG,Sudeste,-0.208,-0.288,1.29
+31011,Capelinha,MG,Sudeste,-0.051,0.614,1.691
+31012,Araçuaí,MG,Sudeste,-0.261,-0.178,1.486
+31013,Pedra Azul,MG,Sudeste,-0.382,0.351,0.236
+31014,Almenara,MG,Sudeste,-0.584,-0.188,0.757
+31015,Teófilo Otoni,MG,Sudeste,-0.276,-0.232,1.247
+31016,Nanuque,MG,Sudeste,0.32,-0.69,0.585
+31017,Ituiutaba,MG,Sudeste,0.556,0.411,-0.686
+31018,Uberlândia,MG,Sudeste,0.919,1.087,-0.461
+31019,Patrocínio,MG,Sudeste,1.229,-0.202,0.048
+31020,Patos de Minas,MG,Sudeste,0.92,-0.609,0.354
+31021,Frutal,MG,Sudeste,1.288,-0.005,-0.643
+31022,Uberaba,MG,Sudeste,0.77,1.222,-1.04
+31023,Araxá,MG,Sudeste,1.028,-0.292,-0.219
+31024,Três Marias,MG,Sudeste,1.615,-0.502,-0.117
+31025,Curvelo,MG,Sudeste,0.31,-0.465,1.406
+31026,Bom Despacho,MG,Sudeste,1.63,-0.533,-0.305
+31027,Sete Lagoas,MG,Sudeste,-0.002,1.093,0.599
+31028,Conceição do Mato Dentro,MG,Sudeste,-0.835,-0.557,1.691
+31029,Pará de Minas,MG,Sudeste,0.796,-0.125,0.569
+31030,Belo Horizonte,MG,Sudeste,-0.094,2.354,0.31
+31031,Itabira,MG,Sudeste,-0.206,-0.413,1.005
+31032,Itaguara,MG,Sudeste,-0.121,-0.603,1.379
+31033,Ouro Preto,MG,Sudeste,-0.899,-0.192,1.339
+31034,Conselheiro Lafaiete,MG,Sudeste,-0.232,-0.767,1.416
+31035,Guanhães,MG,Sudeste,-0.34,-0.169,1.236
+31036,Peçanha,MG,Sudeste,-0.651,-0.188,1.262
+31037,Governador Valadares,MG,Sudeste,-0.352,-0.217,1.062
+31038,Mantena,MG,Sudeste,-0.519,-0.12,1.261
+31039,Ipatinga,MG,Sudeste,-0.822,-0.34,1.095
+31040,Caratinga,MG,Sudeste,-0.163,0.053,1.275
+31041,Aimorés,MG,Sudeste,0.898,0.168,0.932
+31042,Piuí,MG,Sudeste,1.203,-0.836,0.131
+31043,Divinópolis,MG,Sudeste,0.108,-0.483,1.095
+31044,Formiga,MG,Sudeste,0.33,-0.631,1.074
+31045,Campo Belo,MG,Sudeste,1.323,-0.833,0.08
+31046,Oliveira,MG,Sudeste,0.913,-0.732,0.611
+31047,Passos,MG,Sudeste,3.056,-0.444,-0.652
+31048,São Sebastião do Paraíso,MG,Sudeste,2.312,-0.973,-0.566
+31049,Alfenas,MG,Sudeste,2.181,-0.768,-0.427
+31050,Varginha,MG,Sudeste,3.463,-0.61,-1.282
+31051,Poços de Caldas,MG,Sudeste,0.273,-0.771,0.348
+31052,Pouso Alegre,MG,Sudeste,-0.344,1.596,0.194
+31053,Santa Rita do Sapucaí,MG,Sudeste,0.773,-0.62,-0.003
+31054,São Lourenço,MG,Sudeste,0.364,-0.797,0.447
+31055,Andrelândia,MG,Sudeste,0.048,-0.781,0.762
+31056,Itajubá,MG,Sudeste,-0.714,-0.386,0.605
+31057,Lavras,MG,Sudeste,1.842,-0.687,-0.039
+31058,São João Del Rei,MG,Sudeste,0.197,-0.628,0.567
+31059,Barbacena,MG,Sudeste,-0.511,0.76,1.212
+31060,Ponte Nova,MG,Sudeste,-0.238,-0.539,0.83
+31061,Manhuaçu,MG,Sudeste,0.739,-0.73,0.487
+31062,Viçosa,MG,Sudeste,-0.586,-0.363,0.888
+31063,Muriaé,MG,Sudeste,-0.054,-0.858,0.617
+31064,Ubá,MG,Sudeste,-0.07,0.268,1.169
+31065,Juiz de Fora,MG,Sudeste,0.123,-0.289,0.28
+31066,Cataguases,MG,Sudeste,0.54,-0.305,0.445
+32001,Barra de São Francisco,ES,Sudeste,-0.646,1.845,1.367
+32002,Nova Venécia,ES,Sudeste,1.26,4.913,0.714
+32003,Colatina,ES,Sudeste,0.585,3.755,1.519
+32004,Montanha,ES,Sudeste,-0.449,2.676,0.5
+32005,São Mateus,ES,Sudeste,0.347,4.006,1.206
+32006,Linhares,ES,Sudeste,0.55,3.439,1.932
+32007,Afonso Cláudio,ES,Sudeste,0.181,1.986,0.938
+32008,Santa Teresa,ES,Sudeste,0.851,4.322,0.916
+32009,Vitória,ES,Sudeste,-0.53,0.278,1.347
+32010,Guarapari,ES,Sudeste,-0.695,-0.493,1.047
+32011,Alegre,ES,Sudeste,0.52,-0.087,-0.02
+32012,Cachoeiro de Itapemirim,ES,Sudeste,-0.32,0.732,-0.303
+32013,Itapemirim,ES,Sudeste,-1.436,-0.923,-1.964
+33001,Itaperuna,RJ,Sudeste,-0.17,-0.037,-0.033
+33002,Santo Antônio de Pádua,RJ,Sudeste,0.752,1.411,0.383
+33003,Campos dos Goytacazes,RJ,Sudeste,-1.578,-0.312,-0.381
+33004,Macaé,RJ,Sudeste,-0.203,1.67,-0.447
+33005,Três Rios,RJ,Sudeste,-0.476,1.54,1.048
+33006,Cantagalo-Cordeiro,RJ,Sudeste,0.922,-0.331,0.029
+33007,Nova Friburgo,RJ,Sudeste,-0.474,5.469,-0.112
+33008,Santa Maria Madalena,RJ,Sudeste,0.024,0.589,0.237
+33009,Bacia de São João,RJ,Sudeste,-1.217,1.376,-1.414
+33010,Lagos,RJ,Sudeste,-0.882,-0.04,1.312
+33011,Vale do Paraíba Fluminense,RJ,Sudeste,-0.357,1.116,-0.847
+33012,Barra do Piraí,RJ,Sudeste,0.812,0.653,-0.369
+33013,Baía da Ilha Grande,RJ,Sudeste,-0.5,0.742,1.64
+33014,Vassouras,RJ,Sudeste,-0.066,2.882,0.347
+33015,Serrana,RJ,Sudeste,-1.356,6.012,-0.22
+33016,Macacu-Caceribu,RJ,Sudeste,-1.881,-0.905,-0.726
+33017,Itaguaí,RJ,Sudeste,-1.149,0.418,0.058
+33018,Rio de Janeiro,RJ,Sudeste,-1.093,0.851,0.213
+35001,Jales,SP,Sudeste,0.55,0.394,0.539
+35002,Fernandópolis,SP,Sudeste,0.629,0.025,-0.043
+35003,Votuporanga,SP,Sudeste,0.545,-0.6,0.827
+35004,São José do Rio Preto,SP,Sudeste,0.342,-0.104,0.413
+35005,Catanduva,SP,Sudeste,1.719,0.87,-0.024
+35006,Auriflama,SP,Sudeste,1.171,-0.244,-0.241
+35007,Nhandeara,SP,Sudeste,-0.155,-0.612,0.573
+35008,Novo Horizonte,SP,Sudeste,1.162,1.115,0.302
+35009,Barretos,SP,Sudeste,0.717,0.473,0.347
+35010,São Joaquim da Barra,SP,Sudeste,0.403,1.914,-1.17
+35011,Ituverava,SP,Sudeste,-0.136,1.527,-0.087
+35012,Franca,SP,Sudeste,1.749,0.813,-0.689
+35013,Jaboticabal,SP,Sudeste,2.691,1.232,-0.728
+35014,Ribeirão Preto,SP,Sudeste,1.134,1.346,-1.923
+35015,Batatais,SP,Sudeste,0.603,-0.063,0.943
+35016,Andradina,SP,Sudeste,0.381,1.587,-1.908
+35017,Araçatuba,SP,Sudeste,0.349,1.03,-1.171
+35018,Birigui,SP,Sudeste,0.58,-0.05,-0.371
+35019,Lins,SP,Sudeste,1.166,2.984,-2.496
+35020,Bauru,SP,Sudeste,0.431,1.66,0.499
+35021,Jaú,SP,Sudeste,1.322,0.724,0.354
+35022,Avaré,SP,Sudeste,0.264,1.083,-0.457
+35023,Botucatu,SP,Sudeste,1.1,-0.328,0.71
+35024,Araraquara,SP,Sudeste,1.685,1.69,-0.518
+35025,São Carlos,SP,Sudeste,0.269,1.715,-0.556
+35026,Rio Claro,SP,Sudeste,0.873,-0.086,-0.338
+35027,Limeira,SP,Sudeste,1.04,0.679,-0.596
+35028,Piracicaba,SP,Sudeste,2.04,-0.13,-0.333
+35029,Pirassununga,SP,Sudeste,0.999,-0.03,-0.592
+35030,São João da Boa Vista,SP,Sudeste,1.093,0.483,0.272
+35031,Mogi Mirim,SP,Sudeste,0.493,0.686,-0.218
+35032,Campinas,SP,Sudeste,0.122,2.407,-0.684
+35033,Amparo,SP,Sudeste,-0.05,0.275,1.237
+35034,Dracena,SP,Sudeste,1.015,0.041,-0.565
+35035,Adamantina,SP,Sudeste,1.524,-0.681,-0.949
+35036,Presidente Prudente,SP,Sudeste,1.069,1.098,-1.221
+35037,Tupã,SP,Sudeste,0.409,0.907,-1.034
+35038,Marília,SP,Sudeste,1.445,0.53,-0.755
+35039,Assis,SP,Sudeste,2.057,-0.321,-1.144
+35040,Ourinhos,SP,Sudeste,0.784,0.2,-0.012
+35041,Itapeva,SP,Sudeste,0.332,0.685,0.068
+35042,Itapetininga,SP,Sudeste,-0.193,0.216,1.097
+35043,Tatuí,SP,Sudeste,0.832,-0.55,0.619
+35044,Capão Bonito,SP,Sudeste,-0.595,1.279,0.555
+35045,Piedade,SP,Sudeste,-0.299,4.049,0.522
+35046,Sorocaba,SP,Sudeste,0.57,1.67,-0.538
+35047,Jundiaí,SP,Sudeste,0.077,1.881,0.337
+35048,Bragança Paulista,SP,Sudeste,-0.339,1.667,0.734
+35049,Campos do Jordão,SP,Sudeste,-0.222,1.469,0.274
+35050,São José dos Campos,SP,Sudeste,0.462,2.171,-0.4
+35051,Guaratinguetá,SP,Sudeste,0.814,1.463,-0.702
+35052,Bananal,SP,Sudeste,-0.444,-0.323,-0.046
+35053,Paraibuna/Paraitinga,SP,Sudeste,1.087,-0.143,0.551
+35055,Registro,SP,Sudeste,-0.929,-0.735,0.476
+35056,Itanhaém,SP,Sudeste,-0.722,-0.015,0.788
+35059,Guarulhos,SP,Sudeste,-1.021,3.211,-0.235
+35060,Itapecerica da Serra,SP,Sudeste,-0.443,3.97,0.329
+35061,São Paulo,SP,Sudeste,-2.151,4.374,-1.7
+35062,Mogi das Cruzes,SP,Sudeste,-0.416,4.665,0.492
+41001,Paranavaí,PR,Sul,1.096,-0.063,-0.925
+41002,Umuarama,PR,Sul,1.021,-0.835,-0.466
+41003,Cianorte,PR,Sul,1.423,-0.517,-0.722
+41004,Goioerê,PR,Sul,3.953,-1.137,-1.654
+41005,Campo Mourão,PR,Sul,2.974,-0.659,-1.203
+41006,Astorga,PR,Sul,2.127,-0.313,-1.027
+41007,Porecatu,PR,Sul,2.468,-0.483,-2.096
+41008,Floraí,PR,Sul,5.113,-1.425,-3.634
+41009,Maringá,PR,Sul,2.484,0.756,-1.277
+41010,Apucarana,PR,Sul,1.792,-0.16,-0.548
+41011,Londrina,PR,Sul,1.418,0.672,-0.616
+41012,Faxinal,PR,Sul,2.165,0.503,-1.457
+41013,Ivaiporã,PR,Sul,1.778,-0.086,-0.994
+41014,Assaí,PR,Sul,1.666,-0.05,-1.078
+41015,Cornélio Procópio,PR,Sul,1.679,0.153,-0.649
+41016,Jacarezinho,PR,Sul,-0.1,-0.588,0.232
+41017,Ibaiti,PR,Sul,0.673,-0.052,0.242
+41018,Wenceslau Braz,PR,Sul,0.44,-0.565,0.251
+41019,Telêmaco Borba,PR,Sul,-0.148,-0.325,1.065
+41020,Jaguariaíva,PR,Sul,0.132,-0.782,0.76
+41021,Ponta Grossa,PR,Sul,1.345,-0.268,0.04
+41022,Toledo,PR,Sul,5.169,-0.727,-1.684
+41023,Cascavel,PR,Sul,3.196,-0.498,-0.72
+41024,Foz do Iguaçu,PR,Sul,3.513,-0.642,-0.858
+41025,Capanema,PR,Sul,4.443,-0.742,-0.667
+41026,Francisco Beltrão,PR,Sul,4.006,-0.723,-0.528
+41027,Pato Branco,PR,Sul,5.314,-0.757,-0.835
+41028,Pitanga,PR,Sul,1.581,-0.223,-0.229
+41029,Guarapuava,PR,Sul,0.834,0.091,-0.771
+41030,Palmas,PR,Sul,2.122,0.049,-1.237
+41031,Prudentópolis,PR,Sul,2.021,-0.507,0.097
+41032,Irati,PR,Sul,3.38,-0.338,-0.202
+41033,União da Vitória,PR,Sul,1.588,-0.461,0.432
+41034,São Mateus do Sul,PR,Sul,2.392,-0.609,0.332
+41035,Cerro Azul,PR,Sul,-0.258,-0.498,0.712
+41036,Lapa,PR,Sul,2.18,-0.387,0.043
+41037,Curitiba,PR,Sul,0.474,0.624,1.238
+41038,Paranaguá,PR,Sul,-0.101,0.073,0.993
+41039,Rio Negro,PR,Sul,2.872,-0.609,0.164
+42001,São Miguel do Oeste,SC,Sul,5.16,-1.011,-0.503
+42002,Chapecó,SC,Sul,4.522,-0.985,-0.433
+42003,Xanxerê,SC,Sul,3.915,-0.219,-1.361
+42004,Joaçaba,SC,Sul,3.509,-0.366,-0.288
+42005,Concórdia,SC,Sul,4.923,-0.971,-0.43
+42006,Canoinhas,SC,Sul,3.287,-0.508,-0.135
+42007,São Bento do Sul,SC,Sul,1.656,-0.333,0.399
+42008,Joinville,SC,Sul,0.943,0.728,1.103
+42009,Curitibanos,SC,Sul,2.418,-0.015,-0.51
+42010,Campos de Lages,SC,Sul,1.785,-0.678,0.025
+42011,Rio do Sul,SC,Sul,3.432,-0.046,0.27
+42012,Blumenau,SC,Sul,0.868,-0.118,1.276
+42013,Itajaí,SC,Sul,0.761,0.437,0.954
+42014,Ituporanga,SC,Sul,4.234,1.291,-0.196
+42015,Tijucas,SC,Sul,1.734,0.382,0.672
+42016,Florianópolis,SC,Sul,0.165,1.422,0.978
+42017,Tabuleiro,SC,Sul,1.964,1.756,0.134
+42018,Tubarão,SC,Sul,1.666,-0.428,0.549
+42019,Criciúma,SC,Sul,2.538,0.256,0.105
+42020,Araranguá,SC,Sul,3.077,1.241,0.179
+43001,Santa Rosa,RS,Sul,4.938,-0.756,-0.758
+43002,Três Passos,RS,Sul,4.177,-0.916,-0.644
+43003,Frederico Westphalen,RS,Sul,4.11,-0.779,-0.485
+43004,Erechim,RS,Sul,5.041,-1.223,-0.88
+43005,Sananduva,RS,Sul,4.936,-1.065,-0.973
+43006,Cerro Largo,RS,Sul,4.586,0.338,-0.374
+43007,Santo Ângelo,RS,Sul,2.783,-0.766,-0.434
+43008,Ijuí,RS,Sul,5.696,-0.926,-1.301
+43009,Carazinho,RS,Sul,4.953,-0.877,-1.318
+43010,Passo Fundo,RS,Sul,5.67,-0.757,-1.121
+43011,Cruz Alta,RS,Sul,5.095,-0.769,-1.673
+43012,Não-Me-Toque,RS,Sul,7.139,-1.238,-2.306
+43013,Soledade,RS,Sul,2.853,-0.697,-0.229
+43014,Guaporé,RS,Sul,4.073,-1.055,-0.208
+43015,Vacaria,RS,Sul,1.659,-0.448,0.308
+43016,Caxias do Sul,RS,Sul,3.119,0.092,0.18
+43017,Santiago,RS,Sul,1.905,-0.544,-0.302
+43018,Santa Maria,RS,Sul,2.349,-0.225,0.014
+43019,Restinga Seca,RS,Sul,4.636,0.508,-0.71
+43020,Santa Cruz do Sul,RS,Sul,3.473,-0.264,-0.413
+43021,Lajeado-Estrela,RS,Sul,2.335,-0.777,0.254
+43022,Cachoeira do Sul,RS,Sul,2.893,-0.117,-0.105
+43023,Montenegro,RS,Sul,1.817,-0.362,0.648
+43024,Gramado-Canela,RS,Sul,0.912,-0.338,0.932
+43025,São Jerônimo,RS,Sul,1.023,-0.493,0.38
+43026,Porto Alegre,RS,Sul,0.35,1.1,0.283
+43027,Osório,RS,Sul,0.138,-0.11,1.069
+43028,Camaquã,RS,Sul,2.036,0.079,-0.069
+43029,Campanha Ocidental,RS,Sul,0.648,-0.12,0.25
+43030,Campanha Central,RS,Sul,0.465,0.209,-0.612
+43031,Campanha Meridional,RS,Sul,1.151,0.455,-1.39
+43032,Serras de Sudeste,RS,Sul,0.33,-0.468,0.246
+43033,Pelotas,RS,Sul,2.316,-0.281,0.315
+43034,Jaguarão,RS,Sul,1.109,0.28,-1.091
+43035,Litoral Lagunar,RS,Sul,0.221,0.475,0.622
+50001,Baixo Pantanal,MS,Centro-Oeste,-0.546,1.01,-0.311
+50002,Aquidauana,MS,Centro-Oeste,-0.736,-0.37,0.43
+50003,Alto Taquari,MS,Centro-Oeste,0.551,-0.446,0.336
+50004,Campo Grande,MS,Centro-Oeste,-0.816,1.171,-1.006
+50005,Cassilândia,MS,Centro-Oeste,0.551,-0.292,0.441
+50006,Paranaíba,MS,Centro-Oeste,-0.393,0.006,-0.798
+50007,Três Lagoas,MS,Centro-Oeste,0.351,-0.107,0.626
+50008,Nova Andradina,MS,Centro-Oeste,0.106,0.222,-0.8
+50009,Bodoquena,MS,Centro-Oeste,-0.686,-0.146,-0.037
+50010,Dourados,MS,Centro-Oeste,0.006,0.565,-1.374
+50011,Iguatemi,MS,Centro-Oeste,0.199,0.033,-0.789
+51001,Aripuanã,MT,Centro-Oeste,-0.648,-1.139,0.35
+51002,Alta Floresta,MT,Centro-Oeste,0.094,-1.006,0.949
+51003,Colíder,MT,Centro-Oeste,1.301,-1.192,0.85
+51004,Parecis,MT,Centro-Oeste,0.154,-0.33,0.102
+51005,Arinos,MT,Centro-Oeste,-0.202,-0.725,0.591
+51006,Alto Teles Pires,MT,Centro-Oeste,0.845,0.607,-1.755
+51007,Sinop,MT,Centro-Oeste,0.569,0.674,-0.602
+51008,Paranatinga,MT,Centro-Oeste,-0.788,-0.286,-0.468
+51009,Norte Araguaia,MT,Centro-Oeste,-0.613,-1.138,1.058
+51010,Canarana,MT,Centro-Oeste,0.448,-0.985,1.021
+51011,Médio Araguaia,MT,Centro-Oeste,-0.829,-0.293,1.111
+51012,Alto Guaporé,MT,Centro-Oeste,0.53,-0.639,0.776
+51013,Tangará da Serra,MT,Centro-Oeste,-0.645,-0.279,0.64
+51014,Jauru,MT,Centro-Oeste,0.31,-0.504,0.261
+51015,Alto Paraguai,MT,Centro-Oeste,-0.226,-0.458,0.187
+51016,Rosário Oeste,MT,Centro-Oeste,-0.889,-0.356,1.258
+51017,Cuiabá,MT,Centro-Oeste,-0.807,0.115,1.191
+51018,Alto Pantanal,MT,Centro-Oeste,-0.353,-0.915,1.382
+51019,Primavera do Leste,MT,Centro-Oeste,0.035,0.662,1.62
+51020,Tesouro,MT,Centro-Oeste,-0.433,-0.634,0.888
+51021,Rondonópolis,MT,Centro-Oeste,-0.248,0.079,-0.195
+51022,Alto Araguaia,MT,Centro-Oeste,-1.208,-0.604,0.574
+52001,São Miguel do Araguaia,GO,Centro-Oeste,-0.791,0.262,-0.903
+52002,Rio Vermelho,GO,Centro-Oeste,-0.275,-0.483,0.476
+52003,Aragarças,GO,Centro-Oeste,-0.227,-0.511,0.269
+52004,Porangatu,GO,Centro-Oeste,-0.396,-0.612,0.557
+52005,Chapada dos Veadeiros,GO,Centro-Oeste,-1.428,-0.312,-0.959
+52006,Ceres,GO,Centro-Oeste,0.05,-0.669,0.989
+52007,Anápolis,GO,Centro-Oeste,-0.329,-0.236,1.057
+52008,Iporá,GO,Centro-Oeste,0.532,-0.827,0.685
+52009,Anicuns,GO,Centro-Oeste,0.038,-0.983,1.113
+52010,Goiânia,GO,Centro-Oeste,-0.367,0.41,0.801
+52011,Vão do Paranã,GO,Centro-Oeste,-1.263,0.073,0.114
+52012,Entorno de Brasília,GO,Centro-Oeste,-0.611,0.141,0.521
+52013,Sudoeste de Goiás,GO,Centro-Oeste,0.651,-0.083,-0.558
+52014,Vale do Rio dos Bois,GO,Centro-Oeste,0.413,-0.578,0.521
+52015,Meia Ponte,GO,Centro-Oeste,1.105,-0.378,-0.033
+52016,Pires do Rio,GO,Centro-Oeste,0.621,-0.723,0.88
+52017,Catalão,GO,Centro-Oeste,0.718,-0.598,0.868
+52018,Quirinópolis,GO,Centro-Oeste,0.473,-0.214,-0.042
+53001,Brasília,DF,Centro-Oeste,1.355,4.423,-0.185

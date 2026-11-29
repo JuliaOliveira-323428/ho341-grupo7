@@ -1,0 +1,8 @@
+var,rotulo,entre_regioes_pct,dentro_regioes_pct
+p_energia,Energia elétrica (%),28.1,71.9
+p_proprietario,Produtor proprietário (%),8.4,91.6
+p_cooperativa,Associado a cooperativa (%),54.9,45.1
+p_orientacao,Recebe orientação técnica (%),59.9,40.1
+p_irrigacao,Usa irrigação (%),13.1,86.9
+p_financiamento,Obteve financiamento (%),39.5,60.5
+vp_estab,Valor da produção por estab. (mil R$),54.3,45.7
