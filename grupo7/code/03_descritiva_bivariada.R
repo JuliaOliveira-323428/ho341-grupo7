@@ -211,12 +211,12 @@ tab_cor_regiao <- cor_regiao |>
 print(tab_cor_regiao, width = Inf)
 salvar_tab(tab_cor_regiao, "C3_spearman_por_regiao")
 
-# Valor critico do Spearman a 5% (aproximacao pela t), por regiao. Usado na
-# nota da Tabela 3: correlacoes abaixo desse valor nao diferem de zero.
-r_critico <- function(n) { t <- qt(0.975, n - 2); t / sqrt(n - 2 + t^2) }
-criticos <- cor_regiao |> distinct(regiao, n) |> mutate(r_critico = round(r_critico(n), 2))
-print(criticos)
-salvar_tab(criticos, "C3_valores_criticos")
+# D2 (trabalho final): o Censo Agropecuario e um recenseamento, nao uma
+# amostra. As 558 microrregioes sao a populacao, e as correlacoes acima sao
+# parametros descritivos dessa populacao, nao estimativas. Por isso o
+# trabalho final nao usa valores criticos nem limiares de significancia (o
+# bloco de valores criticos da entrega parcial foi retirado). A leitura e
+# pela magnitude e pelo sinal.
 
 # C4. Tabela de contingencia: quartis do valor da producao x Grande Regiao
 contingencia <- micro |>
@@ -227,15 +227,16 @@ contingencia <- micro |>
 tab_cont <- table(contingencia$regiao, contingencia$quartil_vp)
 print(tab_cont)
 print(round(100 * prop.table(tab_cont, margin = 1), 1))   # % na linha
-teste_qui2 <- chisq.test(tab_cont)
-print(teste_qui2)
+# O qui-quadrado entra so como insumo do V de Cramer (medida descritiva de
+# intensidade da associacao). Pelo D2, o p-valor nao e reportado.
+teste_qui2 <- suppressWarnings(chisq.test(tab_cont))
+message("Qui-quadrado (estatistica): ", round(unname(teste_qui2$statistic), 1))
 v_cramer <- sqrt(unname(teste_qui2$statistic) / (sum(tab_cont) * (min(dim(tab_cont)) - 1)))
 message("V de Cramer: ", round(v_cramer, 3))
 salvar_tab(as_tibble(as.data.frame.matrix(tab_cont), rownames = "regiao"),
            "C4_contingencia_regiao_quartil_vp")
 # O que olhar: se as microrregioes do quartil de maior valor se concentram em
-# poucas regioes. Celulas com frequencia esperada abaixo de 5 enfraquecem o
-# qui-quadrado (o R avisa).
+# poucas regioes.
 
 # Registro do ambiente, para quem rodar de novo saber com que versoes rodou
 writeLines(capture.output(sessionInfo()), file.path("output", "sessao_R.txt"))

@@ -9,3 +9,4 @@ source("code/01_coleta.R")              # so baixa o que ainda nao esta em data/
 source("code/02_limpeza.R")
 source("code/03_descritiva_bivariada.R")
 source("code/04_metadados.R")
+source("code/05_multivariada.R")       # trabalho final: ACP, agrupamento, validacao
