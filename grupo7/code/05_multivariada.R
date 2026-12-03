@@ -276,6 +276,15 @@ perfil <- base |>
 print(perfil, width = Inf)
 salvar_tab(perfil, "E7_perfil_dos_grupos")
 
+# Que fatores mais distinguem os grupos? Parcela da variancia de cada fator
+# que se deve as diferencas entre os grupos (eta ao quadrado). Ultima coluna
+# da Tabela 5 do texto.
+dist_fatores <- tibble(var = ROTULOS[FATORES],
+                       entre_grupos_pct = map_dbl(FATORES, ~ 100 * eta2(base[[.x]], base$grupo))) |>
+  arred(1)
+print(dist_fatores)
+salvar_tab(dist_fatores, "E7_variancia_explicada_pelos_grupos")
+
 # =============================================================================
 # E8. ROBUSTEZ: k-medias e corte
 # =============================================================================
@@ -291,7 +300,7 @@ salvar_tab(as_tibble(as.data.frame.matrix(conc_km), rownames = "grupo_ward"),
 # Associa cada grupo de uma particao ao grupo da outra com que mais coincide
 concordancia <- function(tab) sum(apply(tab, 1, max)) / sum(tab)
 
-# (b) Ward sem o corte (557 microrregioes com dados completos)
+# (b) Ward sem o corte (as 558 microrregioes; nao ha ausentes nos seis fatores)
 base_sem <- micro |> filter(if_all(all_of(FATORES), ~ !is.na(.x)))
 g_sem <- cutree(hclust(dist(scale(base_sem[FATORES])), "ward.D2"), K_GRUPOS)
 comum <- inner_join(select(base, cod_micro, grupo),
@@ -310,6 +319,28 @@ robustez <- tibble(
 print(robustez)
 salvar_tab(robustez, "E8_resumo_robustez")
 
+# (c) Sensibilidade ao espaco do agrupamento: Ward sobre os escores da ACP.
+# Aqui a correspondencia e um a um (cada grupo de uma particao so pode
+# corresponder a um grupo da outra), testando as 24 permutacoes possiveis.
+permutacoes <- function(v) {
+  if (length(v) <= 1) return(list(v))
+  do.call(c, lapply(seq_along(v), function(i)
+    lapply(permutacoes(v[-i]), function(p) c(v[i], p))))
+}
+concordancia_1a1 <- function(tab) {
+  max(sapply(permutacoes(seq_len(ncol(tab))),
+             function(p) sum(tab[cbind(seq_len(nrow(tab)), p)]))) / sum(tab)
+}
+g_cp2 <- cutree(hclust(dist(acp$x[, 1:2]), "ward.D2"), K_GRUPOS)
+g_cp3 <- cutree(hclust(dist(acp$x[, 1:3]), "ward.D2"), K_GRUPOS)
+sens_espaco <- tibble(
+  espaco = c("Escores CP1 e CP2", "Escores CP1 a CP3"),
+  concordancia_pct = 100 * c(concordancia_1a1(table(base$grupo, g_cp2)),
+                             concordancia_1a1(table(base$grupo, g_cp3)))) |>
+  arred(1)
+print(sens_espaco)
+salvar_tab(sens_espaco, "E8_sensibilidade_espaco_agrupamento")
+
 # =============================================================================
 # E9. VALIDACAO EXTERNA: valor da producao por estabelecimento (Secao 9)
 # =============================================================================
@@ -326,12 +357,28 @@ validacao <- base |>
 print(validacao)
 salvar_tab(validacao, "E9_validacao_valor_producao")
 
-eta_vp <- tibble(classificacao = c("Grupos (Ward)", "Grandes Regiões"),
-                 variancia_vp_explicada_pct = 100 * c(eta2(base$vp_estab, base$grupo),
-                                                      eta2(base$vp_estab, base$regiao))) |>
+# Quanto os grupos acrescentam a divisao regional: grupos, regioes, os dois
+# juntos e os grupos depois de descontar a media de cada regiao.
+vp_sem_media_regional <- base$vp_estab - ave(base$vp_estab, base$regiao)
+eta_vp <- tibble(classificacao = c("Grupos (Ward)", "Grandes Regiões",
+                                   "Regiões e grupos juntos",
+                                   "Grupos, descontada a média de cada região"),
+                 variancia_vp_explicada_pct = 100 * c(
+                   eta2(base$vp_estab, base$grupo),
+                   eta2(base$vp_estab, base$regiao),
+                   eta2(base$vp_estab, interaction(base$regiao, base$grupo, drop = TRUE)),
+                   eta2(vp_sem_media_regional, base$grupo))) |>
   arred(1)
 print(eta_vp)
 salvar_tab(eta_vp, "E9_variancia_vp_grupos_x_regioes")
+
+# Mediana do valor da producao por grupo dentro de cada regiao (Tabela 7)
+vp_grupo_regiao <- base |>
+  group_by(grupo, regiao) |>
+  summarise(microrregioes = n(), mediana_vp = median(vp_estab), .groups = "drop") |>
+  arred(1)
+print(vp_grupo_regiao, n = Inf)
+salvar_tab(vp_grupo_regiao, "E9_vp_grupo_por_regiao")
 
 comp_reg <- base |> count(grupo, regiao) |>
   pivot_wider(names_from = regiao, values_from = n, values_fill = 0)
